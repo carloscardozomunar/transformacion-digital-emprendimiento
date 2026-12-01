@@ -23,8 +23,9 @@ El artículo analiza 36 documentos de acceso abierto recuperados de Scopus. Para
 | `Figura_5_Diagrama_jerarquico_de_palabras_clave_editable.svg` | Figura 5 del artículo en formato vectorial editable (SVG) |
 | `Figura_6_Mapa_de_acoplamiento_bibliografico.png` | Figura 6 del artículo. Mapa de acoplamiento bibliográfico |
 | `Figura_7_Mapa_factorial_de_palabras.png` | Figura 7 del artículo. Mapa factorial de palabras |
+| `Figura_7_Mapa_factorial_de_palabras_editable.svg` | Figura 7 del artículo en formato vectorial editable (SVG) |
 
-Todas las imágenes PNG están en 300 DPI.
+Las imágenes PNG están en 300 DPI, salvo las figuras 5 y 7, que están en 600 DPI y tienen además su versión vectorial editable (SVG), que se puede ampliar sin perder nitidez.
 
 ## Herramienta
 
